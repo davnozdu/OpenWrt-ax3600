@@ -42,3 +42,13 @@ A template for building OpenWrt with GitHub Actions
 ## License
 
 [MIT](https://github.com/P3TERX/Actions-OpenWrt/blob/main/LICENSE) © [**P3TERX**](https://p3terx.com)
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
